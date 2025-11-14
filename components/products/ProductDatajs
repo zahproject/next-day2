@@ -1,0 +1,25 @@
+
+
+export const products = [
+    {
+      id: 1,
+      name: "Cool Sneakers",
+      price: "$59",
+      image: "/pic2.jpg",
+      description: "High-quality sneakers perfect for everyday wear.",
+    },
+    {
+      id: 2,
+      name: "Stylish Watch",
+      price: "$120",
+      image: "/pic3.jpg",
+      description: "A luxury watch with modern design and durability.",
+    },
+    {
+      id: 3,
+      name: "Modern Backpack",
+      price: "$89",
+      image: "/pic4.jpg",
+      description: "A spacious and durable backpack for school or travel.",
+    },
+  ];
